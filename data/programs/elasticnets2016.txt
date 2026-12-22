@@ -1,0 +1,18 @@
+# ELASTICNETS 2016 (1st ELASTICNETS), held with ONDM 2016
+# source: https://elasticnetworks.ccaba.upc.edu/1st-workshop/programme.html (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | David Larrabeiti {David Larrabeiti Dblpagxdccj} [organizer]; José Alberto Hernández {José Alberto Hernández Dblpfaxceda} [organizer]; Pablo Pavón-Mariño {Pablo Pavón-Mariño Dblpahxbdcj} [organizer]
+@session Invited talks | 
+@keynote Next steps in next-generation Optical Access Network | Leonid G. Kazovsky {Leonid G. Kazovsky Dblpkxleonidgkazovsky}
+@talk Tutorial: Multilayer network planning with Net2Plan | Pablo Pavón-Mariño {Pablo Pavón-Mariño Dblpahxbdcj}
+@talk Tutorial: Decentralized backpressure routing algorithms | Pablo Pavón-Mariño {Pablo Pavón-Mariño Dblpahxbdcj}
+@talk Tutorial: Devices and technologies for Elastic Optical Networks | Miquel Garrich {Miquel Garrich Dblpcaxbaagb}
+@session Papers | 
+SDN orchestration for fixed-mobile convergent 5G services | Ricardo Martínez {Ricardo Martínez Dblpdcxfefcyb}; Arturo Mayoral {Arturo Mayoral Dblpbeaxcbeg}; Manuel Requena {Manuel Requena Dblpbdxbcd}; Nicola Baldo {Nicola Baldo Dblpjexcdbj}; Ricard Vilalta {Ricard Vilalta Dblpacxbbfab}; Ramon Casellas {Ramon Casellas Dblpdexbcid}; Marco Miozzo {Marco Miozzo Dblpcgxbfgg}; Raul Muñoz {Raul Muñoz Dblpejxedgf}; Josep Mangues-Bafalluy {Josep Mangues-Bafalluy Dblpcexfcfg}
+User-centric cloud-based SDN/NFV residential architecture | Ricardo Flores Moyano {Ricardo Flores Moyano Dblpcaaxcfij}; David Fernández {David Fernández Dblpfgxgefjyc}; Luis Bellido {Luis Bellido Dblpdhxfjij}; Carlos M. Lentisco {Carlos M. Lentisco Dblpbfgxeeei}; Encarnación Pastor {Encarnación Pastor Dblpgixcadh}; J. Ruiz; O. Walid
+RINA benefits over SDN multi-layer optical networks | Sergio Leon Gaixas {Sergio Leon Gaixas Dblpbjexbfac}; Jordi Perelló {Jordi Perelló Dblpfaxchca}; Davide Careglio {Davide Careglio Dblphgxcaia}; Josep Solé-Pareta {Josep Solé-Pareta Dblpejxdhgh}; Salvatore Spadaro {Salvatore Spadaro Dblpgixbjgh}
+F2C computing in eHealth scenarios | Xavi Masip-Bruin {Xavi Masip-Bruin Dblpaexeica}; Eva Marín-Tordera {Eva Marín-Tordera Dblpifxbbga}; A. Alonso; S. Sànchez; David Larrabeiti {David Larrabeiti Dblpagxdccj}
+Compact greedy routing with word-metric spaces | D. Aguirre; Lluís Fàbrega {Lluís Fàbrega Dblphgxdadc}; Pere Vilà {Pere Vilà Dblpahxdfdi}; Miguel Camelo {Miguel Camelo Dblpbfaxgejc}
+Topology and weighted spectrum metrics for EON blocking | F. Javier Moreno-Muro {F. Javier Moreno-Muro Dblpcabxjddd}; Pablo Pavón-Mariño {Pablo Pavón-Mariño Dblpahxbdcj}; José R. A. Amazonas {José R. A. Amazonas Dblpbdxedfa}; Josep Solé-Pareta {Josep Solé-Pareta Dblpejxdhgh}
+Packet switching fabrics and 802.1p for 5G fronthaul | David Larrabeiti {David Larrabeiti Dblpagxdccj}; José Alberto Hernández {José Alberto Hernández Dblpfaxceda}; Antonio de la Oliva {Antonio de la Oliva Dblpicxfjaf}; Pedro Reviriego {Pedro Reviriego Dblpgaxcfhj}

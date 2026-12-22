@@ -1,0 +1,82 @@
+edition,year,kind,title,people,session,track,programme
+1,2016,session,Organizers,,,,elasticnets2016.txt
+1,2016,talk,Organizing committee,David Larrabeiti (organizer); José Alberto Hernández (organizer); Pablo Pavón-Mariño (organizer),Organizers,,elasticnets2016.txt
+1,2016,session,Invited talks,,,,elasticnets2016.txt
+1,2016,keynote,Next steps in next-generation Optical Access Network,Leonid G. Kazovsky,Invited talks,,elasticnets2016.txt
+1,2016,talk,Tutorial: Multilayer network planning with Net2Plan,Pablo Pavón-Mariño,Invited talks,,elasticnets2016.txt
+1,2016,talk,Tutorial: Decentralized backpressure routing algorithms,Pablo Pavón-Mariño,Invited talks,,elasticnets2016.txt
+1,2016,talk,Tutorial: Devices and technologies for Elastic Optical Networks,Miquel Garrich,Invited talks,,elasticnets2016.txt
+1,2016,session,Papers,,,,elasticnets2016.txt
+1,2016,paper,SDN orchestration for fixed-mobile convergent 5G services,Ricardo Martínez; Arturo Mayoral; Manuel Requena; Nicola Baldo; Ricard Vilalta; Ramon Casellas; Marco Miozzo; Raul Muñoz; Josep Mangues-Bafalluy,Papers,,elasticnets2016.txt
+1,2016,paper,User-centric cloud-based SDN/NFV residential architecture,Ricardo Flores Moyano; David Fernández; Luis Bellido; Carlos M. Lentisco; Encarnación Pastor; J. Ruiz; O. Walid,Papers,,elasticnets2016.txt
+1,2016,paper,RINA benefits over SDN multi-layer optical networks,Sergio Leon Gaixas; Jordi Perelló; Davide Careglio; Josep Solé-Pareta; Salvatore Spadaro,Papers,,elasticnets2016.txt
+1,2016,paper,F2C computing in eHealth scenarios,Xavi Masip-Bruin; Eva Marín-Tordera; A. Alonso; S. Sànchez; David Larrabeiti,Papers,,elasticnets2016.txt
+1,2016,paper,Compact greedy routing with word-metric spaces,D. Aguirre; Lluís Fàbrega; Pere Vilà; Miguel Camelo,Papers,,elasticnets2016.txt
+1,2016,paper,Topology and weighted spectrum metrics for EON blocking,F. Javier Moreno-Muro; Pablo Pavón-Mariño; José R. A. Amazonas; Josep Solé-Pareta,Papers,,elasticnets2016.txt
+1,2016,paper,Packet switching fabrics and 802.1p for 5G fronthaul,David Larrabeiti; José Alberto Hernández; Antonio de la Oliva; Pedro Reviriego,Papers,,elasticnets2016.txt
+2,2017,session,Organizers,,,,elasticnets2017.txt
+2,2017,talk,Organizing committee,David Larrabeiti (organizer); José Alberto Hernández (organizer); Xavi Masip-Bruin (organizer),Organizers,,elasticnets2017.txt
+2,2017,session,Invited talks,,,,elasticnets2017.txt
+2,2017,keynote,Evolution towards Smart Optical Networking: Where Artificial Intelligence (AI) meets the World of Photonics,Admela Jukan,Invited talks,,elasticnets2017.txt
+2,2017,talk,Tutorial: Reducing False Positives in Network Applications,Pedro Reviriego,Invited talks,,elasticnets2017.txt
+2,2017,talk,Tutorial: Combining Fog and cloud: A novel opportunity for IoT services deployment,Eva Marín-Tordera,Invited talks,,elasticnets2017.txt
+2,2017,talk,Tutorial: Topology spectrum metrics-based resource assignment strategies in EONs,José R. A. Amazonas,Invited talks,,elasticnets2017.txt
+2,2017,talk,Tutorial: 1Gb/s service planning on standard PON technologies,Rafael Sánchez; José Alberto Hernández; David Larrabeiti,Invited talks,,elasticnets2017.txt
+2,2017,session,Session 1,,,,elasticnets2017.txt
+2,2017,paper,Analysis and Simulation of Fronthaul Traffic in C-RAN Scenarios for 5G Transport Networks,Gabriel Otero; José Alberto Hernández; David Larrabeiti,Session 1,,elasticnets2017.txt
+2,2017,paper,PCE-based Transport SDN Controller for Multi-Layer (Packet over Optical Flexi-Grid) Networks,Ricardo Martínez; Ramon Casellas; Ricard Vilalta; Raul Muñoz,Session 1,,elasticnets2017.txt
+2,2017,paper,A Hash-Based Naming Strategy for the Fog-to-Cloud Computing Paradigm,Alejandro Gómez-Cárdenas; Xavi Masip-Bruin; Eva Marín-Tordera; Sarang Kahvazadeh; Jordi Garcia,Session 1,,elasticnets2017.txt
+2,2017,paper,Assessment of Flex-Grid/MCF Optical Networks with ROADM Limited Core Switching Capability,F. Javier Moreno-Muro; Rubén Rumipamba-Zambrano; Pablo Pavón-Mariño; Jordi Perelló; Salvatore Spadaro; Josep Solé-Pareta,Session 1,,elasticnets2017.txt
+2,2017,session,Session 2,,,,elasticnets2017.txt
+2,2017,paper,Securing combined Fog-to-Cloud System through SDN approach,Sarang Kahvazadeh; Vitor Barbosa Souza; Xavi Masip-Bruin; Eva Marín-Tordera; Jordi Garcia; R. Diaz,Session 2,,elasticnets2017.txt
+2,2017,paper,Leveraging edge computing for broadcast as a service in 5G networks,Carlos M. Lentisco; Luis Bellido; Ricardo Flores Moyano; David Fernández; Encarnación Pastor,Session 2,,elasticnets2017.txt
+2,2017,paper,An Adaptive Access Class Barring Scheme for Handling Massive M2M Communications in LTE-A,Israel Leyva-Mayorga; Miguel A. Rodriguez-Hernandez; Vicent Pla; Jorge Martinez-Bauset; Luis Tello-Oquendo; Vicente Casares-Giner,Session 2,,elasticnets2017.txt
+2,2017,paper,Configuration of a GPON testbed for teaching and research purposes,Noemí Merayo; Carlos M. Miguel; Ángel Aguado; Juan Carlos Aguado; Ignacio de Miguel; Ramón J. Durán; Patricia Fernández; Rubén M. Lorenzo; Evaristo J. Abril,Session 2,,elasticnets2017.txt
+2,2017,paper,NFV-based QoS provision for Software Defined Optical Access and Residential Networks,Ricardo Flores Moyano; David Fernández; Luis Bellido; Noemí Merayo; Juan Carlos Aguado; Ignacio de Miguel,Session 2,,elasticnets2017.txt
+3,2017,session,Organizers,,,,elasticnets2017b.txt
+3,2017,talk,Organizing committee,David Larrabeiti (organizer); Ricardo Martínez (organizer),Organizers,,elasticnets2017b.txt
+3,2017,session,Invited talks,,,,elasticnets2017b.txt
+3,2017,keynote,On 5G connected cars,Mikael Fallgren,Invited talks,,elasticnets2017b.txt
+3,2017,keynote,"Programmability, Virtualization, Automation and Slicing as Foundation of Next 5G Telco Networks",Luis M. Contreras,Invited talks,,elasticnets2017b.txt
+3,2017,talk,Tutorial: Mobility models for mobility management,Vicente Casares-Giner,Invited talks,,elasticnets2017b.txt
+3,2017,talk,Tutorial: Towards 5G slicing in Metropolitan Networks: Integrating T-SDN in a NFV context,Ramon Casellas; Ricardo Martínez; Ricard Vilalta; Raul Muñoz,Invited talks,,elasticnets2017b.txt
+3,2017,talk,Tutorial: An overview of the future standard IEEE 802.1cm for fronthaul traffic over ethernet,David Larrabeiti; José Alberto Hernández; Gabriel Otero,Invited talks,,elasticnets2017b.txt
+3,2017,session,Papers,,,,elasticnets2017b.txt
+3,2017,paper,Automatic Transport SDN Restoration of Signal-Degraded Connections in Flexi-Grid Optical Networks,Ricardo Martínez,Papers,,elasticnets2017b.txt
+3,2017,paper,A SDN-based Architecture for Providing Internet-of-Things Connectivity in 5G Systems,Luis Tello-Oquendo,Papers,,elasticnets2017b.txt
+3,2017,paper,Algorithm for Effective Service Mapping in 5G Networks with Optical Backhaul,Lidia Ruiz; Ramón J. Durán; Ignacio de Miguel; Pouria Sayyad Khodashenas; Jose-Juan Pedreno-Manresa; Noemí Merayo; Juan Carlos Aguado; Pablo Pavón-Mariño; Muhammad Shuaib Siddiqui; Patricia Fernández; Rubén M. Lorenzo; Evaristo J. Abril,Papers,,elasticnets2017b.txt
+3,2017,paper,Resource discovery in Internet-wide Fog-to-Cloud deployments,Zeineb Rejiba; Xavi Masip-Bruin; Eva Marín-Tordera,Papers,,elasticnets2017b.txt
+3,2017,paper,Multimedia Streaming Services over 5G Mobile Broadcast Networks,Carlos M. Lentisco; Luis Bellido; F. J. Ruiz; Ricardo Flores Moyano; Encarnación Pastor; David Fernández,Papers,,elasticnets2017b.txt
+3,2017,paper,Accurate Theoretical Delay Modeling and Estimation for aggregated 5G Fronthaul Traffic,Gabriel Otero; José Alberto Hernández; David Larrabeiti,Papers,,elasticnets2017b.txt
+4,2018,session,Organizers,,,,elasticnets2018.txt
+4,2018,talk,Organizing committee,Ramón J. Durán (organizer); Ignacio de Miguel (organizer); David Larrabeiti (organizer),Organizers,,elasticnets2018.txt
+4,2018,session,Invited talks,,,,elasticnets2018.txt
+4,2018,keynote,Red óptica desagregada,Óscar González de Dios,Invited talks,,elasticnets2018.txt
+4,2018,talk,Tutorial: Aprendizaje automático supervisado: Fundamentos y validación,Ignacio de Miguel,Invited talks,,elasticnets2018.txt
+4,2018,talk,Tutorial: Modelos y selección de características,José Alberto Hernández,Invited talks,,elasticnets2018.txt
+4,2018,session,Papers,,,,elasticnets2018.txt
+4,2018,paper,A SVM Approach for Lightpath QoT Estimation in Optical Transport Networks,Javier Mata; Ignacio de Miguel; Ramón J. Durán; Juan Carlos Aguado; Noemí Merayo; Lidia Ruiz; Patricia Fernández; Rubén M. Lorenzo; Evaristo J. Abril,Papers,,elasticnets2018.txt
+4,2018,paper,Supporting SDN in High Speed Switching ASICs,Pedro Reviriego,Papers,,elasticnets2018.txt
+4,2018,paper,A Resource Identity Management Strategy for Combined Fog-to-Cloud Systems,Alejandro Gómez-Cárdenas; Xavi Masip-Bruin; Eva Marín-Tordera; Sarang Kahvazadeh; Jordi Garcia,Papers,,elasticnets2018.txt
+4,2018,paper,On the Splitting Algorithms for Efficient Resource Allocation in LTE-A Networks: Some Insights,Luis Tello-Oquendo; Vicente Casares-Giner; Vicent Pla; Jorge Martinez-Bauset,Papers,,elasticnets2018.txt
+4,2018,paper,On the Need of Joint Bandwidth and NFV Resource Orchestration: A Realistic 5G Access Network Use Case,Jose-Juan Pedreno-Manresa; Pouria Sayyad Khodashenas; Muhammad Shuaib Siddiqui; Pablo Pavón-Mariño,Papers,,elasticnets2018.txt
+4,2018,paper,Research Challenges for Multicast in Optical Networks,David Larrabeiti; José Alberto Hernández; Gabriel Otero; J. Ruiz,Papers,,elasticnets2018.txt
+4,2018,paper,Comparing Different Types of Flexibility when Solving the RSA Problem in EONs,Lidia Ruiz; I. González; Ramón J. Durán; Ignacio de Miguel; Noemí Merayo; Juan Carlos Aguado; Patricia Fernández; Rubén M. Lorenzo; Evaristo J. Abril,Papers,,elasticnets2018.txt
+4,2018,paper,Space Continuity Constraint in Dynamic Flex-Grid/SDM Optical Core Networks: An Evaluation with Spatial and Spectral Super-channels,Rubén Rumipamba-Zambrano; F. Javier Moreno-Muro; Jordi Perelló; Pablo Pavón-Mariño; Salvatore Spadaro,Papers,,elasticnets2018.txt
+4,2018,paper,SDN/NFV Orchestration for dynamic deployment of MVNO within Packet-Optical Aggregation Networks,Ricardo Martínez; Ricard Vilalta; Ramon Casellas; Raul Muñoz,Papers,,elasticnets2018.txt
+5,2018,session,Organizers,,,,elasticnets2018b.txt
+5,2018,talk,Organizing committee,Vicente Casares-Giner (organizer); David Larrabeiti (organizer); José Alberto Hernández (organizer),Organizers,,elasticnets2018b.txt
+5,2018,session,Invited talks,,,,elasticnets2018b.txt
+5,2018,invited,Cloud QoS auditing,Maurizio Naldi,Invited talks,,elasticnets2018b.txt
+5,2018,invited,The evolution of conventional Elastic Optical Networks (EONs) towards Spatially-Spectrally Flexible Optical Networks (SS-FONs),Ioannis Tomkos,Invited talks,,elasticnets2018b.txt
+5,2018,invited,Internet of Things for Smart Cities,Jaime Lloret,Invited talks,,elasticnets2018b.txt
+5,2018,session,Papers,,,,elasticnets2018b.txt
+5,2018,paper,Virtual Multimedia Broadcast and Multicast Service Architecture,Carlos M. Lentisco; Luis Bellido; David Fernández; Ricardo Flores Moyano; Encarnación Pastor,Papers,,elasticnets2018b.txt
+5,2018,paper,Orchestrating Inter-DC Quality-enabled VNFFG Services in Packet/Flexi-Grid Optical Networks,Silvia Fichera; Ricardo Martínez; Ramon Casellas; Barbara Martini; Ricard Vilalta; Raul Muñoz; Piero Castoldi,Papers,,elasticnets2018b.txt
+5,2018,paper,Dynamic bandwidth control and testbed validation of a SDN based GPON,J. Azofra; Noemí Merayo; Juan Carlos Aguado; Ignacio de Miguel; Ramón J. Durán; F. J. Ruiz; C. Vega; David Fernández; Patricia Fernández; Rubén M. Lorenzo; Evaristo J. Abril,Papers,,elasticnets2018b.txt
+5,2018,paper,Can we solve RWA Problems using ML in Optical Networks?,Ignacio Martín; José Alberto Hernández; Sebastian Troia; Francesco Musumeci; Guido Maier; Óscar González de Dios,Papers,,elasticnets2018b.txt
+5,2018,paper,Handover and Deployment Strategy in 5G NFV-enabled Access Networks,Jose-Juan Pedreno-Manresa; Pouria Sayyad Khodashenas; José-Luis Izquierdo-Zaragoza; Pablo Pavón-Mariño,Papers,,elasticnets2018b.txt
+5,2018,paper,Comparison of pairwise and hierarchical strategies for edge computing overflow traffic,Gabriel Otero; Juan Pedro Fernández-Palacios; Michela Svaluto Moreolo; David Larrabeiti; José Alberto Hernández; Josep M. Fabrega; Victor López; Laia Nadal; Ricardo Martínez,Papers,,elasticnets2018b.txt
+5,2018,paper,A Resource Identity Management Strategy for Combined Fog-to-Cloud Systems,Alejandro Gómez-Cárdenas; Xavi Masip-Bruin; Eva Marín-Tordera; Sarang Kahvazadeh; Jordi Garcia,Papers,,elasticnets2018b.txt
+5,2018,paper,A Network-coded Cooperation Protocol for Efficient Massive Content Distribution,Israel Leyva-Mayorga; Roberto Torre; Sreekrishna Pandi; Giang T. Nguyen; Vicent Pla; Jorge Martinez-Bauset; Frank H. P. Fitzek,Papers,,elasticnets2018b.txt
+5,2018,paper,Cost-effective Spatial Super-channel Allocation in Flex-Grid/MCF Optical Core Networks,Rubén Rumipamba-Zambrano; Jordi Perelló; Joan M. Gené; Salvatore Spadaro,Papers,,elasticnets2018b.txt

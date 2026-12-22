@@ -1,0 +1,18 @@
+# ELASTICNETS 2017 (3rd ELASTICNETS)
+# source: https://elasticnetworks.ccaba.upc.edu/3rd-workshop/programme.html (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | David Larrabeiti {David Larrabeiti Dblpagxdccj} [organizer]; Ricardo Martínez {Ricardo Martínez Dblpdcxfefcyb} [organizer]
+@session Invited talks | 
+@keynote On 5G connected cars | Mikael Fallgren {Mikael Fallgren Dblpddxjjfg}
+@keynote Programmability, Virtualization, Automation and Slicing as Foundation of Next 5G Telco Networks | Luis M. Contreras {Luis M. Contreras Dblpbbixjgfg}
+@talk Tutorial: Mobility models for mobility management | Vicente Casares-Giner {Vicente Casares-Giner Dblpeixcjh}
+@talk Tutorial: Towards 5G slicing in Metropolitan Networks: Integrating T-SDN in a NFV context | Ramon Casellas {Ramon Casellas Dblpdexbcid}; Ricardo Martínez {Ricardo Martínez Dblpdcxfefcyb}; Ricard Vilalta {Ricard Vilalta Dblpacxbbfab}; Raul Muñoz {Raul Muñoz Dblpejxedgf}
+@talk Tutorial: An overview of the future standard IEEE 802.1cm for fronthaul traffic over ethernet | David Larrabeiti {David Larrabeiti Dblpagxdccj}; José Alberto Hernández {José Alberto Hernández Dblpfaxceda}; Gabriel Otero {Gabriel Otero Dblpbidxgedeyb}
+@session Papers | 
+Automatic Transport SDN Restoration of Signal-Degraded Connections in Flexi-Grid Optical Networks | Ricardo Martínez {Ricardo Martínez Dblpdcxfefcyb}
+A SDN-based Architecture for Providing Internet-of-Things Connectivity in 5G Systems | Luis Tello-Oquendo {Luis Tello-Oquendo Dblpbdjxheca}
+Algorithm for Effective Service Mapping in 5G Networks with Optical Backhaul | Lidia Ruiz {Lidia Ruiz Dblpjcxhgbd}; Ramón J. Durán {Ramón J. Durán Dblpbaxedih}; Ignacio de Miguel {Ignacio de Miguel Dblpddxgcbb}; Pouria Sayyad Khodashenas {Pouria Sayyad Khodashenas Dblpbdixgihb}; Jose-Juan Pedreno-Manresa {Jose-Juan Pedreno-Manresa Dblpbibxhhaa}; Noemí Merayo {Noemí Merayo Dblpacxbadf}; Juan Carlos Aguado {Juan Carlos Aguado Dblpchxgdeg}; Pablo Pavón-Mariño {Pablo Pavón-Mariño Dblpahxbdcj}; Muhammad Shuaib Siddiqui {Muhammad Shuaib Siddiqui Dblpbihxgjgg}; Patricia Fernández {Patricia Fernández Dblpjfxcfdb}; Rubén M. Lorenzo {Rubén M. Lorenzo Dblpcexeebf}; Evaristo J. Abril {Evaristo J. Abril Dblpedxfcha}
+Resource discovery in Internet-wide Fog-to-Cloud deployments | Zeineb Rejiba {Zeineb Rejiba Dblpbhixdbeh}; Xavi Masip-Bruin {Xavi Masip-Bruin Dblpaexeica}; Eva Marín-Tordera {Eva Marín-Tordera Dblpifxbbga}
+Multimedia Streaming Services over 5G Mobile Broadcast Networks | Carlos M. Lentisco {Carlos M. Lentisco Dblpbfgxeeei}; Luis Bellido {Luis Bellido Dblpdhxfjij}; F. J. Ruiz; Ricardo Flores Moyano {Ricardo Flores Moyano Dblpcaaxcfij}; Encarnación Pastor {Encarnación Pastor Dblpgixcadh}; David Fernández {David Fernández Dblpfgxgefjyc}
+Accurate Theoretical Delay Modeling and Estimation for aggregated 5G Fronthaul Traffic | Gabriel Otero {Gabriel Otero Dblpbidxgedeyb}; José Alberto Hernández {José Alberto Hernández Dblpfaxceda}; David Larrabeiti {David Larrabeiti Dblpagxdccj}

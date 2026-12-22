@@ -1,0 +1,22 @@
+# Settings of the ELASTICNETS atlas. Read by tools/build_atlas.py.
+id: elasticnets
+short: "ELASTICNETS"
+name: "International Workshop on Elastic Networks Design and Optimisation"
+edition_word: workshop
+repo: https://github.com/ATLAS-science/ELASTICNETS_atlas
+site: https://atlas-science.github.io/ELASTICNETS_atlas/
+intro: >-
+  Every circle is a person who took part in ELASTICNETS, the International Workshop on Elastic Networks Design and Optimisation:
+  a workshop of a Spanish research network on "elastic" networks: optical and mobile networks that stretch or shrink to carry just as much traffic as is needed.
+  It met five times from 2016 to 2018: with ONDM in 2016, with IWQoS in 2017, and three times on its own in Spain.
+  A line joins two people who wrote a paper together; a thicker line means more joint papers.
+  The people are matched with dblp, the computer science bibliography, which gives every author an id of their own;
+  the papers come from the pages of the workshop.
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Not complete yet: the exact titles of the papers of 2016 (they are shortened here) and the full author lists of two papers of October 2017.
+talks_note: >-
+  Keynotes, talks and organizers are shown with a label and counted apart from the papers; choose what to
+  see in the list “Show”.

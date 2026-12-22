@@ -1,0 +1,22 @@
+# ELASTICNETS 2017 (2nd ELASTICNETS), held with IWQOS 2017
+# source: https://elasticnetworks.ccaba.upc.edu/2nd-workshop/programme.html (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | David Larrabeiti {David Larrabeiti Dblpagxdccj} [organizer]; José Alberto Hernández {José Alberto Hernández Dblpfaxceda} [organizer]; Xavi Masip-Bruin {Xavi Masip-Bruin Dblpaexeica} [organizer]
+@session Invited talks | 
+@keynote Evolution towards Smart Optical Networking: Where Artificial Intelligence (AI) meets the World of Photonics | Admela Jukan {Admela Jukan Dblpdaxbgba}
+@talk Tutorial: Reducing False Positives in Network Applications | Pedro Reviriego {Pedro Reviriego Dblpgaxcfhj}
+@talk Tutorial: Combining Fog and cloud: A novel opportunity for IoT services deployment | Eva Marín-Tordera {Eva Marín-Tordera Dblpifxbbga}
+@talk Tutorial: Topology spectrum metrics-based resource assignment strategies in EONs | José R. A. Amazonas {José R. A. Amazonas Dblpbdxedfa}
+@talk Tutorial: 1Gb/s service planning on standard PON technologies | Rafael Sánchez; José Alberto Hernández {José Alberto Hernández Dblpfaxceda}; David Larrabeiti {David Larrabeiti Dblpagxdccj}
+@session Session 1 | 
+Analysis and Simulation of Fronthaul Traffic in C-RAN Scenarios for 5G Transport Networks | Gabriel Otero {Gabriel Otero Dblpbidxgedeyb}; José Alberto Hernández {José Alberto Hernández Dblpfaxceda}; David Larrabeiti {David Larrabeiti Dblpagxdccj}
+PCE-based Transport SDN Controller for Multi-Layer (Packet over Optical Flexi-Grid) Networks | Ricardo Martínez {Ricardo Martínez Dblpdcxfefcyb}; Ramon Casellas {Ramon Casellas Dblpdexbcid}; Ricard Vilalta {Ricard Vilalta Dblpacxbbfab}; Raul Muñoz {Raul Muñoz Dblpejxedgf}
+A Hash-Based Naming Strategy for the Fog-to-Cloud Computing Paradigm | Alejandro Gómez-Cárdenas {Alejandro Gómez-Cárdenas Dblpcbexbecf}; Xavi Masip-Bruin {Xavi Masip-Bruin Dblpaexeica}; Eva Marín-Tordera {Eva Marín-Tordera Dblpifxbbga}; Sarang Kahvazadeh {Sarang Kahvazadeh Dblpcafxibcb}; Jordi Garcia {Jordi Garcia Dblpahxcjfayb}
+Assessment of Flex-Grid/MCF Optical Networks with ROADM Limited Core Switching Capability | F. Javier Moreno-Muro {F. Javier Moreno-Muro Dblpcabxjddd}; Rubén Rumipamba-Zambrano {Rubén Rumipamba-Zambrano Dblpcabxjcjb}; Pablo Pavón-Mariño {Pablo Pavón-Mariño Dblpahxbdcj}; Jordi Perelló {Jordi Perelló Dblpfaxchca}; Salvatore Spadaro {Salvatore Spadaro Dblpgixbjgh}; Josep Solé-Pareta {Josep Solé-Pareta Dblpejxdhgh}
+@session Session 2 | 
+Securing combined Fog-to-Cloud System through SDN approach | Sarang Kahvazadeh {Sarang Kahvazadeh Dblpcafxibcb}; Vitor Barbosa Souza {Vitor Barbosa Souza Dblpdhxibdj}; Xavi Masip-Bruin {Xavi Masip-Bruin Dblpaexeica}; Eva Marín-Tordera {Eva Marín-Tordera Dblpifxbbga}; Jordi Garcia {Jordi Garcia Dblpahxcjfayb}; R. Diaz {R. Diaz Dblpbbixaaef}
+Leveraging edge computing for broadcast as a service in 5G networks | Carlos M. Lentisco {Carlos M. Lentisco Dblpbfgxeeei}; Luis Bellido {Luis Bellido Dblpdhxfjij}; Ricardo Flores Moyano {Ricardo Flores Moyano Dblpcaaxcfij}; David Fernández {David Fernández Dblpfgxgefjyc}; Encarnación Pastor {Encarnación Pastor Dblpgixcadh}
+An Adaptive Access Class Barring Scheme for Handling Massive M2M Communications in LTE-A | Israel Leyva-Mayorga {Israel Leyva-Mayorga Dblpbcexiebe}; Miguel A. Rodriguez-Hernandez {Miguel A. Rodriguez-Hernandez Dblpjixhdda}; Vicent Pla {Vicent Pla Dblphexgcec}; Jorge Martinez-Bauset {Jorge Martinez-Bauset Dblpccxeic}; Luis Tello-Oquendo {Luis Tello-Oquendo Dblpbdjxheca}; Vicente Casares-Giner {Vicente Casares-Giner Dblpeixcjh}
+Configuration of a GPON testbed for teaching and research purposes | Noemí Merayo {Noemí Merayo Dblpacxbadf}; Carlos M. Miguel; Ángel Aguado; Juan Carlos Aguado {Juan Carlos Aguado Dblpchxgdeg}; Ignacio de Miguel {Ignacio de Miguel Dblpddxgcbb}; Ramón J. Durán {Ramón J. Durán Dblpbaxedih}; Patricia Fernández {Patricia Fernández Dblpjfxcfdb}; Rubén M. Lorenzo {Rubén M. Lorenzo Dblpcexeebf}; Evaristo J. Abril {Evaristo J. Abril Dblpedxfcha}
+NFV-based QoS provision for Software Defined Optical Access and Residential Networks | Ricardo Flores Moyano {Ricardo Flores Moyano Dblpcaaxcfij}; David Fernández {David Fernández Dblpfgxgefjyc}; Luis Bellido {Luis Bellido Dblpdhxfjij}; Noemí Merayo {Noemí Merayo Dblpacxbadf}; Juan Carlos Aguado {Juan Carlos Aguado Dblpchxgdeg}; Ignacio de Miguel {Ignacio de Miguel Dblpddxgcbb}
