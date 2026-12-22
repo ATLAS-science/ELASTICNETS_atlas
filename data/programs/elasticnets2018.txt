@@ -1,0 +1,19 @@
+# ELASTICNETS 2018 (4th ELASTICNETS)
+# source: https://elasticnetworks.ccaba.upc.edu/4th-workshop/programme.html (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Ramón J. Durán {Ramón J. Durán Dblpbaxedih} [organizer]; Ignacio de Miguel {Ignacio de Miguel Dblpddxgcbb} [organizer]; David Larrabeiti {David Larrabeiti Dblpagxdccj} [organizer]
+@session Invited talks | 
+@keynote Red óptica desagregada | Óscar González de Dios {Óscar González de Dios Dblpegxccca}
+@talk Tutorial: Aprendizaje automático supervisado: Fundamentos y validación | Ignacio de Miguel {Ignacio de Miguel Dblpddxgcbb}
+@talk Tutorial: Modelos y selección de características | José Alberto Hernández {José Alberto Hernández Dblpfaxceda}
+@session Papers | 
+A SVM Approach for Lightpath QoT Estimation in Optical Transport Networks | Javier Mata {Javier Mata Dblpcbdxbcic}; Ignacio de Miguel {Ignacio de Miguel Dblpddxgcbb}; Ramón J. Durán {Ramón J. Durán Dblpbaxedih}; Juan Carlos Aguado {Juan Carlos Aguado Dblpchxgdeg}; Noemí Merayo {Noemí Merayo Dblpacxbadf}; Lidia Ruiz {Lidia Ruiz Dblpjcxhgbd}; Patricia Fernández {Patricia Fernández Dblpjfxcfdb}; Rubén M. Lorenzo {Rubén M. Lorenzo Dblpcexeebf}; Evaristo J. Abril {Evaristo J. Abril Dblpedxfcha}
+Supporting SDN in High Speed Switching ASICs | Pedro Reviriego {Pedro Reviriego Dblpgaxcfhj}
+A Resource Identity Management Strategy for Combined Fog-to-Cloud Systems | Alejandro Gómez-Cárdenas {Alejandro Gómez-Cárdenas Dblpcbexbecf}; Xavi Masip-Bruin {Xavi Masip-Bruin Dblpaexeica}; Eva Marín-Tordera {Eva Marín-Tordera Dblpifxbbga}; Sarang Kahvazadeh {Sarang Kahvazadeh Dblpcafxibcb}; Jordi Garcia {Jordi Garcia Dblpahxcjfayb}
+On the Splitting Algorithms for Efficient Resource Allocation in LTE-A Networks: Some Insights | Luis Tello-Oquendo {Luis Tello-Oquendo Dblpbdjxheca}; Vicente Casares-Giner {Vicente Casares-Giner Dblpeixcjh}; Vicent Pla {Vicent Pla Dblphexgcec}; Jorge Martinez-Bauset {Jorge Martinez-Bauset Dblpccxeic}
+On the Need of Joint Bandwidth and NFV Resource Orchestration: A Realistic 5G Access Network Use Case | Jose-Juan Pedreno-Manresa {Jose-Juan Pedreno-Manresa Dblpbibxhhaa}; Pouria Sayyad Khodashenas {Pouria Sayyad Khodashenas Dblpbdixgihb}; Muhammad Shuaib Siddiqui {Muhammad Shuaib Siddiqui Dblpbihxgjgg}; Pablo Pavón-Mariño {Pablo Pavón-Mariño Dblpahxbdcj}
+Research Challenges for Multicast in Optical Networks | David Larrabeiti {David Larrabeiti Dblpagxdccj}; José Alberto Hernández {José Alberto Hernández Dblpfaxceda}; Gabriel Otero {Gabriel Otero Dblpbidxgedeyb}; J. Ruiz
+Comparing Different Types of Flexibility when Solving the RSA Problem in EONs | Lidia Ruiz {Lidia Ruiz Dblpjcxhgbd}; I. González; Ramón J. Durán {Ramón J. Durán Dblpbaxedih}; Ignacio de Miguel {Ignacio de Miguel Dblpddxgcbb}; Noemí Merayo {Noemí Merayo Dblpacxbadf}; Juan Carlos Aguado {Juan Carlos Aguado Dblpchxgdeg}; Patricia Fernández {Patricia Fernández Dblpjfxcfdb}; Rubén M. Lorenzo {Rubén M. Lorenzo Dblpcexeebf}; Evaristo J. Abril {Evaristo J. Abril Dblpedxfcha}
+Space Continuity Constraint in Dynamic Flex-Grid/SDM Optical Core Networks: An Evaluation with Spatial and Spectral Super-channels | Rubén Rumipamba-Zambrano {Rubén Rumipamba-Zambrano Dblpcabxjcjb}; F. Javier Moreno-Muro {F. Javier Moreno-Muro Dblpcabxjddd}; Jordi Perelló {Jordi Perelló Dblpfaxchca}; Pablo Pavón-Mariño {Pablo Pavón-Mariño Dblpahxbdcj}; Salvatore Spadaro {Salvatore Spadaro Dblpgixbjgh}
+SDN/NFV Orchestration for dynamic deployment of MVNO within Packet-Optical Aggregation Networks | Ricardo Martínez {Ricardo Martínez Dblpdcxfefcyb}; Ricard Vilalta {Ricard Vilalta Dblpacxbbfab}; Ramon Casellas {Ramon Casellas Dblpdexbcid}; Raul Muñoz {Raul Muñoz Dblpejxedgf}
